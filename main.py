@@ -1,15 +1,20 @@
 """One line from your suitcase after the trip.
 
-v1 draft: the plain version of the most recognizable suitcase grievance --
-it made it all the way home, then got abandoned by the front door,
-unopened, for a week.
+v1 -> v2 revision: v1 stated the grievance plainly ("left by the front
+door unopened for a whole week") but had no texture -- any bag could say
+it. v2 replaces the generic summary with three specific, instantly
+recognizable suitcase moments in escalating order: being sat on to force
+the zip shut (overpacking), being dragged home on one good wheel (the
+broken wheel everyone limps home with), and then the abandonment by the
+door. The punchline lands last: a week later it is still full of dirty
+laundry, so the neglect is not just the suitcase's problem anymore.
 """
 
 import os
 
 LINE = (
-    "I made it home from the trip, and then you left me by the front door "
-    "unopened for a whole week."
+    "You sat on me to zip me shut, dragged me home on one good wheel, "
+    "then left me by the door for a week — still full of dirty laundry."
 )
 
 
