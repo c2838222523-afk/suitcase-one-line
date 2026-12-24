@@ -1,20 +1,19 @@
-"""One line from your suitcase after the trip.
+"""One line from your suitcase after the trip (make.fun entry, v2).
 
-v1 -> v2 revision: v1 stated the grievance plainly ("left by the front
-door unopened for a whole week") but had no texture -- any bag could say
-it. v2 replaces the generic summary with three specific, instantly
-recognizable suitcase moments in escalating order: being sat on to force
-the zip shut (overpacking), being dragged home on one good wheel (the
-broken wheel everyone limps home with), and then the abandonment by the
-door. The punchline lands last: a week later it is still full of dirty
-laundry, so the neglect is not just the suitcase's problem anymore.
+Revision notes: v1 was a list of three grievances (sat on to zip,
+dragged on one wheel, left by the door a week) with no consequence.
+Judge brief: specific grievance, reader feels accused, deadpan,
+compact, a twist. Lessons from past one-line contests: one scene,
+one landing, a real consequence beats a list of complaints.
+Draft below keeps the week by the door and adds the forgotten
+souvenir cheese as the consequence.
 """
 
 import os
 
 LINE = (
-    "You sat on me to zip me shut, dragged me home on one good wheel, "
-    "then left me by the door for a week — still full of dirty laundry."
+    "A week by the door, still packed. That souvenir cheese you "
+    "forgot in me is opening itself tonight."
 )
 
 
